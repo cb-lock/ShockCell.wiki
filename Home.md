@@ -74,3 +74,24 @@ https://m.de.aliexpress.com/item/32915272728.html
 
 Cblock 
 
+
+***
+# How to prepare the software for use with the Arduino IDE
+
+- Rename the file Defs_template.h to Defs.h
+- This is necessary to customize the creadentials for Wi-Fi/WLAN access und connecting the Telegram bot.
+
+# How to do the Telegram setup
+
+## Step 1: Create the bot
+
+https://telegrambots.github.io/book/1/quickstart.html
+
+### Result
+This step provides as a result the bot authentication token. It has the following pattern:
+
+1234567:4TT8bAc8GHUspu3ERYn-KGcvsvGB9u_n4ddy
+
+This token is needed in the source code in file Defs.h
+
+## Step 2: 
