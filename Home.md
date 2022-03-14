@@ -82,6 +82,13 @@ Cblock
 
 
 ***
+# How to setup the components of the light version of this project
+
+![Schematic](https://github.com/cb-lock/ShockCell/blob/main/ShockCell%20light_Schaltplan.png?raw=true)
+
+![Board design](https://github.com/cb-lock/ShockCell/blob/main/ShockCell%20light_Steckplatine.png?raw=true)
+
+***
 # How to prepare the software for use with the Arduino IDE
 
 - Rename the file Defs_template.h to Defs.h
