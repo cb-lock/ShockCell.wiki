@@ -12,7 +12,7 @@ Chastity play between a remote holder and a chastity device wearer requires secu
 
 I use a chastity assembly consisting of a special chastity cage with an integrated shock device and an electronically controlled, Wi-Fi enabled key safe for my chastity keys with an integrated remote control for the shock device. With this project, I want to give others the opportunity to do the same or exchange ideas and improve the concept.
 
-## Description
+## Safe description
 
 The key safe consists of a flat box with a hinged cover that automatically locks once pressed shut. It incorporates a microcontroller board hosting the entire software of this project. The microcontroller board connects to several sensors and actors:
 * Actor activating the keypad button of the remote control for the shock device,
@@ -22,6 +22,12 @@ The key safe consists of a flat box with a hinged cover that automatically locks
 The key safe encloses a compartment for storing the keys as well as all other components.
 
 It is connected to the LAN as a Wi-Fi based client and powered over USB.
+
+## Shocker description (light version)
+
+Instead of the full safe with integrated shocker control, a light version with the shocker control only can be realized. In this version, the internet connectivity and app control is identical. The advantage is significantly reduced complexity building this.
+
+The schematic and board design is provided below labeled as "light" version.
 
 ## Operation
 
